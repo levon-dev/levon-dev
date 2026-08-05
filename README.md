@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi there, I'm Levon Gukasov! 👋
 
-<!--
-**levon-dev/levon-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+- 🛡️ I am an aspiring Cybersecurity Specialist, currently building my foundation in IT and Information Security.
+- 🤖 AI Enthusiast: I work extensively with Neural Networks and AI tools to optimize my workflow and code.
+- 💻 Currently focusing on: Linux administration, Networking basics, and automation with Python & Bash.
+- 🏃‍♂️ Outside of tech: I am deeply passionate about sports, fitness, and maintaining a disciplined lifestyle.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack & Tools
+- **OS:** Linux (Ubuntu/Kali) basics, Bash scripting
+- **Languages:** Python (Automation & Scripting), Basics of Bash
+- **AI Tools:** Prompt Engineering, Neural Networks integration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 My Activity
+![My GitHub stats]
+
