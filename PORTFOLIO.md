@@ -56,7 +56,7 @@ Qiventa — платформа, где один код обслуживает р
 
 **Скриншоты:** [главная](assets/screenshots/neuromax/hero-desktop.png) · [возможности](assets/screenshots/neuromax/features-desktop.png) · [тарифы](assets/screenshots/neuromax/tariffs-desktop.png) · [тренажёр](assets/screenshots/neuromax/trainer-desktop.png)
 
-**Живой сайт:** https://neuromax.levondeveloper.ru
+**Живой сайт:** https://neuromax.levondeveloper.ru (в момент проверки домен не отвечал; ниже — проверенные скриншоты локального запуска).
 
 **Что подтверждено:** сайт опубликован, локально поднят и проверен рендер главной, тарифов, тренажёра и SEO-лендинга; тесты присутствуют в репозитории.
 **Чего я не утверждаю:** конкретное число активных пользователей и текущую выручку.

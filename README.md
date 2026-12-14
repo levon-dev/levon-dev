@@ -12,7 +12,7 @@
 | Проект | Что это | Стек | Статус |
 |---|---|---|---|
 | **Qiventa** | Мультитенантная платформа онлайн-записи с админкой и PWA | React 19, TypeScript, Vite, Supabase, PostgreSQL | Активная разработка, есть [живой лендинг](https://booking.levondeveloper.ru) |
-| **NeuroM.A.X.** | AI-помощник для учёбы: бот MAX, сайт, админка, платежи | Python, Supabase, OpenAI-compatible API, ЮKassa | [Опубликован](https://neuromax.levondeveloper.ru), часть интеграций выключена по умолчанию |
+| **NeuroM.A.X.** | AI-помощник для учёбы: бот MAX, сайт, админка, платежи | Python, Supabase, OpenAI-compatible API, ЮKassa | Сайт: [neuromax.levondeveloper.ru](https://neuromax.levondeveloper.ru) (если недоступен — см. скриншоты), часть интеграций выключена |
 | **Speech Flow** | Тренажёр речи: 28-дневный курс, голосовые упражнения | Next.js, React, TypeScript, Supabase, Vercel | [Опубликован](https://speech-flow-mu.vercel.app/) |
 | **Client Hub** | Клиентский кабинет на TanStack + Prisma | React, TanStack, Prisma, PostgreSQL | Кодовая база найдена, локальный запуск требует зависимостей |
 | **Lead Generator** | Сбор контактов компаний и выгрузка в Excel | Python, BeautifulSoup, pandas | Рабочий demo-прогон |
