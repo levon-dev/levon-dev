@@ -11,12 +11,13 @@
 
 | Проект | Что это | Стек | Статус |
 |---|---|---|---|
-| **Qiventa** | Мультитенантная платформа онлайн-записи с админкой и PWA | React 19, TypeScript, Vite, Supabase, PostgreSQL | Активная разработка, есть опубликованные сборки |
-| **NeuroM.A.X.** | AI-помощник для учёбы: бот MAX, сайт, админка, платежи | Python, Supabase, OpenAI-compatible API, ЮKassa | Кодовая база готова, часть интеграций выключена по умолчанию |
-| **Speech Flow** | Тренажёр речи: 28-дневный курс, голосовые упражнения | Next.js, React, TypeScript, Supabase, Vercel | Опубликован |
+| **Qiventa** | Мультитенантная платформа онлайн-записи с админкой и PWA | React 19, TypeScript, Vite, Supabase, PostgreSQL | Активная разработка, есть [живой лендинг](https://booking.levondeveloper.ru) |
+| **NeuroM.A.X.** | AI-помощник для учёбы: бот MAX, сайт, админка, платежи | Python, Supabase, OpenAI-compatible API, ЮKassa | [Опубликован](https://neuromax.levondeveloper.ru), часть интеграций выключена по умолчанию |
+| **Speech Flow** | Тренажёр речи: 28-дневный курс, голосовые упражнения | Next.js, React, TypeScript, Supabase, Vercel | [Опубликован](https://speech-flow-mu.vercel.app/) |
 | **Client Hub** | Клиентский кабинет на TanStack + Prisma | React, TanStack, Prisma, PostgreSQL | Кодовая база найдена, локальный запуск требует зависимостей |
 | **Lead Generator** | Сбор контактов компаний и выгрузка в Excel | Python, BeautifulSoup, pandas | Рабочий demo-прогон |
 | **Commercial Sites** | Серия нишевых лендингов для малого бизнеса | HTML, CSS, JS, Python | Набор готовых макетов |
+| **Levon.Dev** | Личный сайт-портфолио с интерактивными кейсами | React, TypeScript, Three.js, Framer Motion | [Опубликован](https://levondeveloper.ru) |
 
 Подробные карточки — в [PORTFOLIO.md](PORTFOLIO.md). Честный список незавершённого — в [GRAVEYARD.md](GRAVEYARD.md).
 
@@ -27,9 +28,16 @@
 3. Документирую решения: что готово, что не проверено, где границы.
 4. Отделяю локальную проверку от реального production-подтверждения.
 
+## Скриншоты проектов
+
+| Qiventa | NeuroM.A.X. | Speech Flow |
+|---|---|---|
+| ![Qiventa](assets/screenshots/qiventa-live/desktop.png) | ![NeuroM.A.X.](assets/screenshots/neuromax/hero-desktop.png) | ![Speech Flow](assets/screenshots/speech-flow/desktop.png) |
+
 ## Сейчас
 
 - Развиваю Qiventa как продуктовую платформу для малого бизнеса.
+- Развиваю NeuroM.A.X. и вывожу его на рынок.
 - Собираю публичное портфолио и архив проектов.
 - Изучаю информационную безопасность и автоматизацию.
 

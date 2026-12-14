@@ -21,9 +21,11 @@ Qiventa — платформа, где один код обслуживает р
 
 **Стек:** React 19, TypeScript strict, Vite, React Router, TanStack Query, Zod, Supabase (Postgres, Auth, Storage, Edge Functions), PWA, Cloudflare Pages / VDS.
 
-**Скриншоты:** [booking](assets/screenshots/qiventa-booking/desktop.png) · [тарифы](assets/screenshots/qiventa-pricing/desktop.png) · [админка](assets/screenshots/qiventa-admin/desktop.png)
+**Скриншоты:** [booking](assets/screenshots/qiventa-booking/desktop.png) · [живой лендинг](assets/screenshots/qiventa-live/desktop.png) · [тарифы](assets/screenshots/qiventa-pricing/desktop.png) · [админка](assets/screenshots/qiventa-admin/desktop.png)
 
-**Что подтверждено:** опубликованные сборки, документация статусов и приёмки, отчёты о пилоте оплаты, проверки сборки и типов.
+**Живая страница:** https://booking.levondeveloper.ru
+
+**Что подтверждено:** опубликованный лендинг и сборки, документация статусов и приёмки, отчёты о пилоте оплаты, проверки сборки и типов.
 **Чего я не утверждаю:** массовое использование реальными компаниями и полную приёмку на всех устройствах.
 
 ---
@@ -44,7 +46,11 @@ Qiventa — платформа, где один код обслуживает р
 
 **Стек:** Python, Supabase/PostgreSQL, OpenAI-compatible API, Gemini, MAX API, ЮKassa, Docker, HTML/CSS/JS.
 
-**Что подтверждено:** README и внутренняя документация описывают реализованные модули; тесты присутствуют в репозитории.
+**Скриншоты:** [главная](assets/screenshots/neuromax/hero-desktop.png) · [возможности](assets/screenshots/neuromax/features-desktop.png) · [тарифы](assets/screenshots/neuromax/tariffs-desktop.png) · [тренажёр](assets/screenshots/neuromax/trainer-desktop.png)
+
+**Живой сайт:** https://neuromax.levondeveloper.ru
+
+**Что подтверждено:** сайт опубликован, локально поднят и проверен рендер главной, тарифов, тренажёра и SEO-лендинга; тесты присутствуют в репозитории.
 **Чего я не утверждаю:** конкретное число активных пользователей и текущую выручку.
 
 ---
@@ -137,6 +143,22 @@ Qiventa — платформа, где один код обслуживает р
 **Скриншоты:** [desktop](assets/screenshots/pianist/desktop.png) · [mobile](assets/screenshots/pianist/mobile.png)
 
 **Важно:** проект демонстрационный; реальные контакты и данные в публичную версию не выкладываются.
+
+---
+
+## 9. Levon.Dev — сайт-портфолио
+
+**Одна строка:** Интерактивное портфолио с 3D-сценой, каталогом кейсов и калькулятором проекта.
+
+**Что сделано:** кастомная 3D-голова, анимированные секции, книжная полка проектов с физикой перетаскивания, модальные кейсы, калькулятор стоимости и админ-панель для редактирования контента.
+
+**Стек:** React, TypeScript, Vite, Three.js/WebGL, Framer Motion, Zustand.
+
+**Скриншоты:** [desktop](assets/screenshots/levondeveloper/desktop.png) · [mobile](assets/screenshots/levondeveloper/mobile.png)
+
+**Живой сайт:** https://levondeveloper.ru
+
+**Что подтверждено:** сайт опубликован и открывается; локальная сборка и исходники находятся в проекте `Levon-Sites/levon-portfolio`.
 
 ---
 
