@@ -34,6 +34,12 @@
 |---|---|---|
 | ![Qiventa](assets/screenshots/qiventa-live/desktop.png) | ![NeuroM.A.X.](assets/screenshots/neuromax/hero-desktop.png) | ![Speech Flow](assets/screenshots/speech-flow/desktop.png) |
 
+### Qiventa: путь заявки
+
+| Клиент | Уведомление | Смета |
+|---|---|---|
+| ![форма](assets/screenshots/qiventa-video/01-client-address-photos.png) | ![Telegram](assets/screenshots/qiventa-video/03-telegram-new-request.png) | ![цена](assets/screenshots/qiventa-video/04-owner-sets-price.png) |
+
 ## Сейчас
 
 - Развиваю Qiventa как продуктовую платформу для малого бизнеса.
